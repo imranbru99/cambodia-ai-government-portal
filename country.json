@@ -1,0 +1,1791 @@
+{
+  "name": "Cambodia",
+  "slug": "cambodia",
+  "iso2": "KH",
+  "accent": "#032EA1",
+  "capital": "Phnom Penh",
+  "officialName": "Kingdom of Cambodia",
+  "tagline": "Phnom Penh desks of Hun Manet's royal government, from the Khmer ID card to the NSSF",
+  "population": "~17.4 million (2025 estimate)",
+  "departmentsOnline": 30,
+  "languages": [
+    "Khmer"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Cults and religion, inspection, and border affairs are separate desks",
+    "The health equity card, NSSF, and ID-Poor list are the names on the forms",
+    "Provinces from the Thai border to Mondulkiri are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-education-youth-and-sport",
+    "office-of-the-council-of-ministers",
+    "ministry-of-economy-and-finance",
+    "ministry-of-interior",
+    "ministry-of-national-defence"
+  ],
+  "nationalFocus": "Hun Manet's Phnom Penh government: the Khmer identity card, the health equity card, the NSSF, and the grade 12 exam.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Phnom Penh",
+        "districts": [
+          {
+            "name": "Chamkar Mon",
+            "areas": [
+              "Chamkar Mon",
+              "Doun Penh"
+            ]
+          },
+          {
+            "name": "Doun Penh",
+            "areas": [
+              "Doun Penh",
+              "Chamkar Mon"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kandal",
+        "districts": [
+          {
+            "name": "Ta Khmau",
+            "areas": [
+              "Ta Khmau",
+              "Khsach Kandal"
+            ]
+          },
+          {
+            "name": "Khsach Kandal",
+            "areas": [
+              "Khsach Kandal",
+              "Ta Khmau"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Siem Reap",
+        "districts": [
+          {
+            "name": "Siem Reap",
+            "areas": [
+              "Siem Reap",
+              "Puok"
+            ]
+          },
+          {
+            "name": "Puok",
+            "areas": [
+              "Puok",
+              "Siem Reap"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Battambang",
+        "districts": [
+          {
+            "name": "Battambang",
+            "areas": [
+              "Battambang",
+              "Sangkae"
+            ]
+          },
+          {
+            "name": "Sangkae",
+            "areas": [
+              "Sangkae",
+              "Battambang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kampong Cham",
+        "districts": [
+          {
+            "name": "Kampong Cham",
+            "areas": [
+              "Kampong Cham",
+              "Batheay"
+            ]
+          },
+          {
+            "name": "Batheay",
+            "areas": [
+              "Batheay",
+              "Kampong Cham"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sihanoukville",
+        "districts": [
+          {
+            "name": "Prey Nob",
+            "areas": [
+              "Prey Nob",
+              "Stueng Hav"
+            ]
+          },
+          {
+            "name": "Stueng Hav",
+            "areas": [
+              "Stueng Hav",
+              "Prey Nob"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kampot",
+        "districts": [
+          {
+            "name": "Kampot",
+            "areas": [
+              "Kampot",
+              "Angkor Chey"
+            ]
+          },
+          {
+            "name": "Angkor Chey",
+            "areas": [
+              "Angkor Chey",
+              "Kampot"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prey Veng",
+        "districts": [
+          {
+            "name": "Prey Veng",
+            "areas": [
+              "Prey Veng",
+              "Ba Phnum"
+            ]
+          },
+          {
+            "name": "Ba Phnum",
+            "areas": [
+              "Ba Phnum",
+              "Prey Veng"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Takeo",
+        "districts": [
+          {
+            "name": "Doun Kaev",
+            "areas": [
+              "Doun Kaev",
+              "Bati"
+            ]
+          },
+          {
+            "name": "Bati",
+            "areas": [
+              "Bati",
+              "Doun Kaev"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Banteay Meanchey",
+        "districts": [
+          {
+            "name": "Serei Saophoan",
+            "areas": [
+              "Serei Saophoan",
+              "Poipet"
+            ]
+          },
+          {
+            "name": "Poipet",
+            "areas": [
+              "Poipet",
+              "Serei Saophoan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Svay Rieng",
+        "districts": [
+          {
+            "name": "Svay Rieng",
+            "areas": [
+              "Svay Rieng",
+              "Bavet"
+            ]
+          },
+          {
+            "name": "Bavet",
+            "areas": [
+              "Bavet",
+              "Svay Rieng"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mondulkiri",
+        "districts": [
+          {
+            "name": "Senmonorom",
+            "areas": [
+              "Senmonorom",
+              "Kaev Seima"
+            ]
+          },
+          {
+            "name": "Kaev Seima",
+            "areas": [
+              "Kaev Seima",
+              "Senmonorom"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ratanakiri",
+        "districts": [
+          {
+            "name": "Banlung",
+            "areas": [
+              "Banlung",
+              "Lumphat"
+            ]
+          },
+          {
+            "name": "Lumphat",
+            "areas": [
+              "Lumphat",
+              "Banlung"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kep",
+        "districts": [
+          {
+            "name": "Kep",
+            "areas": [
+              "Kep",
+              "Damnak Chang'aeur"
+            ]
+          },
+          {
+            "name": "Damnak Chang'aeur",
+            "areas": [
+              "Damnak Chang'aeur",
+              "Kep"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Constitutional monarchy. The King is head of state. The prime minister leads the Council of Ministers, which is responsible to the National Assembly.",
+  "executive": "Verified 2 December 2026: King Norodom Sihamoni; Prime Minister Hun Manet, in office since 22 August 2023. Hun Sen remains president of the Cambodian People's Party. Education, youth and sport and health are separate ministries in the royal government template.",
+  "repoDescription": "Cambodia portal for Hun Manet's Phnom Penh government: the Khmer identity card, the health equity card, and the NSSF. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Government_of_Cambodia",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "Ministry of Health is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "HeartPulse",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Health equity card",
+          "description": "Health equity card is filed with Ministry of Health. Ministry of Health is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Referral hospital slip",
+          "description": "Referral hospital slip is filed with Ministry of Health. Ministry of Health is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Vaccination card",
+          "description": "Vaccination card is filed with Ministry of Health. Ministry of Health is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Health equity card file, so Ministry of Health sends the applicant back.",
+        "Referral hospital slip slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination card was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Health will not open a Health equity card file from a phone photo alone.",
+        "Keep the stamped receipt for Referral hospital slip with the Khmer identity card until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Health equity card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Health equity card",
+              "body": "Ministry of Health is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Health equity card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Health equity card receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education-youth-and-sport",
+      "name": "Ministry of Education, Youth and Sport",
+      "description": "Ministry of Education, Youth and Sport is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "GraduationCap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Grade 12 exam registration",
+          "description": "Grade 12 exam registration is filed with Ministry of Education, Youth and Sport. Ministry of Education, Youth and Sport is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is filed with Ministry of Education, Youth and Sport. Ministry of Education, Youth and Sport is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Teacher deployment note",
+          "description": "Teacher deployment note is filed with Ministry of Education, Youth and Sport. Ministry of Education, Youth and Sport is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Grade 12 exam registration file, so Ministry of Education, Youth and Sport sends the applicant back.",
+        "School enrolment slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher deployment note was issued without the stamp Ministry of Education, Youth and Sport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Education, Youth and Sport will not open a Grade 12 exam registration file from a phone photo alone.",
+        "Keep the stamped receipt for School enrolment with the Khmer identity card until Ministry of Education, Youth and Sport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Grade 12 exam registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Grade 12 exam registration",
+              "body": "Ministry of Education, Youth and Sport is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Grade 12 exam registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Grade 12 exam registration receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "office-of-the-council-of-ministers",
+      "name": "Office of the Council of Ministers",
+      "description": "Office of the Council of Ministers is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Cabinet decision extract",
+          "description": "Cabinet decision extract is filed with Office of the Council of Ministers. Office of the Council of Ministers is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Council follow-up",
+          "description": "Council follow-up is filed with Office of the Council of Ministers. Office of the Council of Ministers is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Royal gazette copy",
+          "description": "Royal gazette copy is filed with Office of the Council of Ministers. Office of the Council of Ministers is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Cabinet decision extract file, so Office of the Council of Ministers sends the applicant back.",
+        "Council follow-up slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Royal gazette copy was issued without the stamp Office of the Council of Ministers requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Office of the Council of Ministers will not open a Cabinet decision extract file from a phone photo alone.",
+        "Keep the stamped receipt for Council follow-up with the Khmer identity card until Office of the Council of Ministers marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cabinet decision extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cabinet decision extract",
+              "body": "Office of the Council of Ministers is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Cabinet decision extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cabinet decision extract receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economy-and-finance",
+      "name": "Ministry of Economy and Finance",
+      "description": "Ministry of Economy and Finance is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Banknote",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "GDT tax return",
+          "description": "GDT tax return is filed with Ministry of Economy and Finance. Ministry of Economy and Finance is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Economy and Finance. Ministry of Economy and Finance is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Public finance extract",
+          "description": "Public finance extract is filed with Ministry of Economy and Finance. Ministry of Economy and Finance is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the GDT tax return file, so Ministry of Economy and Finance sends the applicant back.",
+        "Customs declaration slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Public finance extract was issued without the stamp Ministry of Economy and Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Economy and Finance will not open a GDT tax return file from a phone photo alone.",
+        "Keep the stamped receipt for Customs declaration with the Khmer identity card until Ministry of Economy and Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File GDT tax return",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for GDT tax return",
+              "body": "Ministry of Economy and Finance is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the GDT tax return form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the GDT tax return receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-interior",
+      "name": "Ministry of Interior",
+      "description": "Ministry of Interior is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Khmer identity card",
+          "description": "Khmer identity card is filed with Ministry of Interior. Ministry of Interior is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Residence book",
+          "description": "Residence book is filed with Ministry of Interior. Ministry of Interior is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Police clearance",
+          "description": "Police clearance is filed with Ministry of Interior. Ministry of Interior is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Khmer identity card file, so Ministry of Interior sends the applicant back.",
+        "Residence book slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Police clearance was issued without the stamp Ministry of Interior requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Interior will not open a Khmer identity card file from a phone photo alone.",
+        "Keep the stamped receipt for Residence book with the Khmer identity card until Ministry of Interior marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Khmer identity card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Khmer identity card",
+              "body": "Ministry of Interior is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Khmer identity card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Khmer identity card receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-national-defence",
+      "name": "Ministry of National Defence",
+      "description": "Ministry of National Defence is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Service certificate",
+          "description": "Service certificate is filed with Ministry of National Defence. Ministry of National Defence is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of National Defence. Ministry of National Defence is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Veteran note",
+          "description": "Veteran note is filed with Ministry of National Defence. Ministry of National Defence is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Service certificate file, so Ministry of National Defence sends the applicant back.",
+        "Defence clearance slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veteran note was issued without the stamp Ministry of National Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of National Defence will not open a Service certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the Khmer identity card until Ministry of National Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Service certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Service certificate",
+              "body": "Ministry of National Defence is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Service certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Service certificate receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs-and-international-cooperation",
+      "name": "Ministry of Foreign Affairs and International Cooperation",
+      "description": "Ministry of Foreign Affairs and International Cooperation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Globe",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs and International Cooperation. Ministry of Foreign Affairs and International Cooperation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Ministry of Foreign Affairs and International Cooperation. Ministry of Foreign Affairs and International Cooperation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is filed with Ministry of Foreign Affairs and International Cooperation. Ministry of Foreign Affairs and International Cooperation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Consular registration file, so Ministry of Foreign Affairs and International Cooperation sends the applicant back.",
+        "Passport application slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Document legalisation was issued without the stamp Ministry of Foreign Affairs and International Cooperation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Foreign Affairs and International Cooperation will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Passport application with the Khmer identity card until Ministry of Foreign Affairs and International Cooperation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Ministry of Foreign Affairs and International Cooperation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "Ministry of Justice is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Scale",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Criminal record",
+          "description": "Criminal record is filed with Ministry of Justice. Ministry of Justice is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Court copy",
+          "description": "Court copy is filed with Ministry of Justice. Ministry of Justice is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Notary extract",
+          "description": "Notary extract is filed with Ministry of Justice. Ministry of Justice is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Criminal record file, so Ministry of Justice sends the applicant back.",
+        "Court copy slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Notary extract was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Justice will not open a Criminal record file from a phone photo alone.",
+        "Keep the stamped receipt for Court copy with the Khmer identity card until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Criminal record",
+              "body": "Ministry of Justice is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Criminal record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Criminal record receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-land-management-urban-planning-and-construction",
+      "name": "Ministry of Land Management, Urban Planning and Construction",
+      "description": "Ministry of Land Management, Urban Planning and Construction is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Home",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Land title query",
+          "description": "Land title query is filed with Ministry of Land Management, Urban Planning and Construction. Ministry of Land Management, Urban Planning and Construction is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Construction permit",
+          "description": "Construction permit is filed with Ministry of Land Management, Urban Planning and Construction. Ministry of Land Management, Urban Planning and Construction is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Cadastral extract",
+          "description": "Cadastral extract is filed with Ministry of Land Management, Urban Planning and Construction. Ministry of Land Management, Urban Planning and Construction is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Land title query file, so Ministry of Land Management, Urban Planning and Construction sends the applicant back.",
+        "Construction permit slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Cadastral extract was issued without the stamp Ministry of Land Management, Urban Planning and Construction requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Land Management, Urban Planning and Construction will not open a Land title query file from a phone photo alone.",
+        "Keep the stamped receipt for Construction permit with the Khmer identity card until Ministry of Land Management, Urban Planning and Construction marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Land title query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Land title query",
+              "body": "Ministry of Land Management, Urban Planning and Construction is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Land title query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Land title query receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-civil-service",
+      "name": "Ministry of Civil Service",
+      "description": "Ministry of Civil Service is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Building2",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Civil service record",
+          "description": "Civil service record is filed with Ministry of Civil Service. Ministry of Civil Service is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Payroll query",
+          "description": "Payroll query is filed with Ministry of Civil Service. Ministry of Civil Service is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Appointment letter",
+          "description": "Appointment letter is filed with Ministry of Civil Service. Ministry of Civil Service is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Civil service record file, so Ministry of Civil Service sends the applicant back.",
+        "Payroll query slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Appointment letter was issued without the stamp Ministry of Civil Service requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Civil Service will not open a Civil service record file from a phone photo alone.",
+        "Keep the stamped receipt for Payroll query with the Khmer identity card until Ministry of Civil Service marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil service record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Civil service record",
+              "body": "Ministry of Civil Service is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Civil service record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Civil service record receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-forestry-and-fisheries",
+      "name": "Ministry of Agriculture, Forestry and Fisheries",
+      "description": "Ministry of Agriculture, Forestry and Fisheries is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Wheat",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is filed with Ministry of Agriculture, Forestry and Fisheries. Ministry of Agriculture, Forestry and Fisheries is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is filed with Ministry of Agriculture, Forestry and Fisheries. Ministry of Agriculture, Forestry and Fisheries is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Forestry permit",
+          "description": "Forestry permit is filed with Ministry of Agriculture, Forestry and Fisheries. Ministry of Agriculture, Forestry and Fisheries is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Farmer registration file, so Ministry of Agriculture, Forestry and Fisheries sends the applicant back.",
+        "Fishing licence slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Forestry permit was issued without the stamp Ministry of Agriculture, Forestry and Fisheries requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Agriculture, Forestry and Fisheries will not open a Farmer registration file from a phone photo alone.",
+        "Keep the stamped receipt for Fishing licence with the Khmer identity card until Ministry of Agriculture, Forestry and Fisheries marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farmer registration",
+              "body": "Ministry of Agriculture, Forestry and Fisheries is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Farmer registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farmer registration receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-commerce",
+      "name": "Ministry of Commerce",
+      "description": "Ministry of Commerce is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Briefcase",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Business registration",
+          "description": "Business registration is filed with Ministry of Commerce. Ministry of Commerce is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Certificate of origin",
+          "description": "Certificate of origin is filed with Ministry of Commerce. Ministry of Commerce is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Trade licence",
+          "description": "Trade licence is filed with Ministry of Commerce. Ministry of Commerce is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Business registration file, so Ministry of Commerce sends the applicant back.",
+        "Certificate of origin slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Trade licence was issued without the stamp Ministry of Commerce requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Commerce will not open a Business registration file from a phone photo alone.",
+        "Keep the stamped receipt for Certificate of origin with the Khmer identity card until Ministry of Commerce marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Business registration",
+              "body": "Ministry of Commerce is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Business registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Business registration receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-cults-and-religion",
+      "name": "Ministry of Cults and Religion",
+      "description": "Ministry of Cults and Religion is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Pagoda registration",
+          "description": "Pagoda registration is filed with Ministry of Cults and Religion. Ministry of Cults and Religion is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Religious festival permit",
+          "description": "Religious festival permit is filed with Ministry of Cults and Religion. Ministry of Cults and Religion is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Cults file",
+          "description": "Cults file is filed with Ministry of Cults and Religion. Ministry of Cults and Religion is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Pagoda registration file, so Ministry of Cults and Religion sends the applicant back.",
+        "Religious festival permit slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Cults file was issued without the stamp Ministry of Cults and Religion requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Cults and Religion will not open a Pagoda registration file from a phone photo alone.",
+        "Keep the stamped receipt for Religious festival permit with the Khmer identity card until Ministry of Cults and Religion marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pagoda registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Pagoda registration",
+              "body": "Ministry of Cults and Religion is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Pagoda registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Pagoda registration receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture-and-fine-arts",
+      "name": "Ministry of Culture and Fine Arts",
+      "description": "Ministry of Culture and Fine Arts is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Heritage permit",
+          "description": "Heritage permit is filed with Ministry of Culture and Fine Arts. Ministry of Culture and Fine Arts is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Arts grant",
+          "description": "Arts grant is filed with Ministry of Culture and Fine Arts. Ministry of Culture and Fine Arts is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Performance licence",
+          "description": "Performance licence is filed with Ministry of Culture and Fine Arts. Ministry of Culture and Fine Arts is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Heritage permit file, so Ministry of Culture and Fine Arts sends the applicant back.",
+        "Arts grant slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Performance licence was issued without the stamp Ministry of Culture and Fine Arts requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Culture and Fine Arts will not open a Heritage permit file from a phone photo alone.",
+        "Keep the stamped receipt for Arts grant with the Khmer identity card until Ministry of Culture and Fine Arts marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heritage permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Heritage permit",
+              "body": "Ministry of Culture and Fine Arts is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Heritage permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Heritage permit receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment",
+      "name": "Ministry of Environment",
+      "description": "Ministry of Environment is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Trees",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Environmental impact approval",
+          "description": "Environmental impact approval is filed with Ministry of Environment. Ministry of Environment is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Protected area pass",
+          "description": "Protected area pass is filed with Ministry of Environment. Ministry of Environment is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Waste complaint",
+          "description": "Waste complaint is filed with Ministry of Environment. Ministry of Environment is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Environmental impact approval file, so Ministry of Environment sends the applicant back.",
+        "Protected area pass slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Waste complaint was issued without the stamp Ministry of Environment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Environment will not open a Environmental impact approval file from a phone photo alone.",
+        "Keep the stamped receipt for Protected area pass with the Khmer identity card until Ministry of Environment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental impact approval",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental impact approval",
+              "body": "Ministry of Environment is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Environmental impact approval form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental impact approval receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-industry-science-technology-and-innovation",
+      "name": "Ministry of Industry, Science, Technology and Innovation",
+      "description": "Ministry of Industry, Science, Technology and Innovation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Factory",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Factory licence",
+          "description": "Factory licence is filed with Ministry of Industry, Science, Technology and Innovation. Ministry of Industry, Science, Technology and Innovation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Innovation grant",
+          "description": "Innovation grant is filed with Ministry of Industry, Science, Technology and Innovation. Ministry of Industry, Science, Technology and Innovation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Standards certificate",
+          "description": "Standards certificate is filed with Ministry of Industry, Science, Technology and Innovation. Ministry of Industry, Science, Technology and Innovation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Factory licence file, so Ministry of Industry, Science, Technology and Innovation sends the applicant back.",
+        "Innovation grant slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Standards certificate was issued without the stamp Ministry of Industry, Science, Technology and Innovation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Industry, Science, Technology and Innovation will not open a Factory licence file from a phone photo alone.",
+        "Keep the stamped receipt for Innovation grant with the Khmer identity card until Ministry of Industry, Science, Technology and Innovation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Factory licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Factory licence",
+              "body": "Ministry of Industry, Science, Technology and Innovation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Factory licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Factory licence receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-information",
+      "name": "Ministry of Information",
+      "description": "Ministry of Information is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Media licence",
+          "description": "Media licence is filed with Ministry of Information. Ministry of Information is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Publication clearance",
+          "description": "Publication clearance is filed with Ministry of Information. Ministry of Information is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Broadcast complaint",
+          "description": "Broadcast complaint is filed with Ministry of Information. Ministry of Information is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Media licence file, so Ministry of Information sends the applicant back.",
+        "Publication clearance slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Broadcast complaint was issued without the stamp Ministry of Information requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Information will not open a Media licence file from a phone photo alone.",
+        "Keep the stamped receipt for Publication clearance with the Khmer identity card until Ministry of Information marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Media licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Media licence",
+              "body": "Ministry of Information is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Media licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Media licence receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-inspection",
+      "name": "Ministry of Inspection",
+      "description": "Ministry of Inspection is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Scale",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Inspection complaint",
+          "description": "Inspection complaint is filed with Ministry of Inspection. Ministry of Inspection is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Audit follow-up",
+          "description": "Audit follow-up is filed with Ministry of Inspection. Ministry of Inspection is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Integrity report",
+          "description": "Integrity report is filed with Ministry of Inspection. Ministry of Inspection is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Inspection complaint file, so Ministry of Inspection sends the applicant back.",
+        "Audit follow-up slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Integrity report was issued without the stamp Ministry of Inspection requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Inspection will not open a Inspection complaint file from a phone photo alone.",
+        "Keep the stamped receipt for Audit follow-up with the Khmer identity card until Ministry of Inspection marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inspection complaint",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inspection complaint",
+              "body": "Ministry of Inspection is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Inspection complaint form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inspection complaint receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-and-vocational-training",
+      "name": "Ministry of Labour and Vocational Training",
+      "description": "Ministry of Labour and Vocational Training is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "NSSF registration",
+          "description": "NSSF registration is filed with Ministry of Labour and Vocational Training. Ministry of Labour and Vocational Training is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Work permit",
+          "description": "Work permit is filed with Ministry of Labour and Vocational Training. Ministry of Labour and Vocational Training is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Vocational certificate",
+          "description": "Vocational certificate is filed with Ministry of Labour and Vocational Training. Ministry of Labour and Vocational Training is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the NSSF registration file, so Ministry of Labour and Vocational Training sends the applicant back.",
+        "Work permit slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vocational certificate was issued without the stamp Ministry of Labour and Vocational Training requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Labour and Vocational Training will not open a NSSF registration file from a phone photo alone.",
+        "Keep the stamped receipt for Work permit with the Khmer identity card until Ministry of Labour and Vocational Training marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NSSF registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for NSSF registration",
+              "body": "Ministry of Labour and Vocational Training is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the NSSF registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the NSSF registration receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-mines-and-energy",
+      "name": "Ministry of Mines and Energy",
+      "description": "Ministry of Mines and Energy is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Zap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Electricity account",
+          "description": "Electricity account is filed with Ministry of Mines and Energy. Ministry of Mines and Energy is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Mining licence",
+          "description": "Mining licence is filed with Ministry of Mines and Energy. Ministry of Mines and Energy is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Energy permit",
+          "description": "Energy permit is filed with Ministry of Mines and Energy. Ministry of Mines and Energy is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Electricity account file, so Ministry of Mines and Energy sends the applicant back.",
+        "Mining licence slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Energy permit was issued without the stamp Ministry of Mines and Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Mines and Energy will not open a Electricity account file from a phone photo alone.",
+        "Keep the stamped receipt for Mining licence with the Khmer identity card until Ministry of Mines and Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Electricity account",
+              "body": "Ministry of Mines and Energy is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Electricity account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Electricity account receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-planning",
+      "name": "Ministry of Planning",
+      "description": "Ministry of Planning is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Civil registration extract",
+          "description": "Civil registration extract is filed with Ministry of Planning. Ministry of Planning is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Planning statistic",
+          "description": "Planning statistic is filed with Ministry of Planning. Ministry of Planning is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "ID-poor query",
+          "description": "ID-poor query is filed with Ministry of Planning. Ministry of Planning is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Civil registration extract file, so Ministry of Planning sends the applicant back.",
+        "Planning statistic slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for ID-poor query was issued without the stamp Ministry of Planning requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Planning will not open a Civil registration extract file from a phone photo alone.",
+        "Keep the stamped receipt for Planning statistic with the Khmer identity card until Ministry of Planning marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil registration extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Civil registration extract",
+              "body": "Ministry of Planning is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Civil registration extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Civil registration extract receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-posts-and-telecommunications",
+      "name": "Ministry of Posts and Telecommunications",
+      "description": "Ministry of Posts and Telecommunications is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "SIM registration query",
+          "description": "SIM registration query is filed with Ministry of Posts and Telecommunications. Ministry of Posts and Telecommunications is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Telecom licence",
+          "description": "Telecom licence is filed with Ministry of Posts and Telecommunications. Ministry of Posts and Telecommunications is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Postal complaint",
+          "description": "Postal complaint is filed with Ministry of Posts and Telecommunications. Ministry of Posts and Telecommunications is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the SIM registration query file, so Ministry of Posts and Telecommunications sends the applicant back.",
+        "Telecom licence slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Postal complaint was issued without the stamp Ministry of Posts and Telecommunications requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Posts and Telecommunications will not open a SIM registration query file from a phone photo alone.",
+        "Keep the stamped receipt for Telecom licence with the Khmer identity card until Ministry of Posts and Telecommunications marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SIM registration query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for SIM registration query",
+              "body": "Ministry of Posts and Telecommunications is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the SIM registration query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the SIM registration query receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-works-and-transport",
+      "name": "Ministry of Public Works and Transport",
+      "description": "Ministry of Public Works and Transport is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Bus",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is filed with Ministry of Public Works and Transport. Ministry of Public Works and Transport is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Vehicle card",
+          "description": "Vehicle card is filed with Ministry of Public Works and Transport. Ministry of Public Works and Transport is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Road report",
+          "description": "Road report is filed with Ministry of Public Works and Transport. Ministry of Public Works and Transport is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Driving licence file, so Ministry of Public Works and Transport sends the applicant back.",
+        "Vehicle card slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Road report was issued without the stamp Ministry of Public Works and Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Public Works and Transport will not open a Driving licence file from a phone photo alone.",
+        "Keep the stamped receipt for Vehicle card with the Khmer identity card until Ministry of Public Works and Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Driving licence",
+              "body": "Ministry of Public Works and Transport is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Driving licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Driving licence receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-rural-development",
+      "name": "Ministry of Rural Development",
+      "description": "Ministry of Rural Development is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Home",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Rural road report",
+          "description": "Rural road report is filed with Ministry of Rural Development. Ministry of Rural Development is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Village development file",
+          "description": "Village development file is filed with Ministry of Rural Development. Ministry of Rural Development is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Water point query",
+          "description": "Water point query is filed with Ministry of Rural Development. Ministry of Rural Development is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Rural road report file, so Ministry of Rural Development sends the applicant back.",
+        "Village development file slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Water point query was issued without the stamp Ministry of Rural Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Rural Development will not open a Rural road report file from a phone photo alone.",
+        "Keep the stamped receipt for Village development file with the Khmer identity card until Ministry of Rural Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Rural road report",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Rural road report",
+              "body": "Ministry of Rural Development is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Rural road report form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Rural road report receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-social-affairs-veterans-and-youth-rehabilitation",
+      "name": "Ministry of Social Affairs, Veterans and Youth Rehabilitation",
+      "description": "Ministry of Social Affairs, Veterans and Youth Rehabilitation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "HandHeart",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Veteran allowance",
+          "description": "Veteran allowance is filed with Ministry of Social Affairs, Veterans and Youth Rehabilitation. Ministry of Social Affairs, Veterans and Youth Rehabilitation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Disability file",
+          "description": "Disability file is filed with Ministry of Social Affairs, Veterans and Youth Rehabilitation. Ministry of Social Affairs, Veterans and Youth Rehabilitation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Youth rehabilitation note",
+          "description": "Youth rehabilitation note is filed with Ministry of Social Affairs, Veterans and Youth Rehabilitation. Ministry of Social Affairs, Veterans and Youth Rehabilitation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Veteran allowance file, so Ministry of Social Affairs, Veterans and Youth Rehabilitation sends the applicant back.",
+        "Disability file slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Youth rehabilitation note was issued without the stamp Ministry of Social Affairs, Veterans and Youth Rehabilitation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Social Affairs, Veterans and Youth Rehabilitation will not open a Veteran allowance file from a phone photo alone.",
+        "Keep the stamped receipt for Disability file with the Khmer identity card until Ministry of Social Affairs, Veterans and Youth Rehabilitation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Veteran allowance",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Veteran allowance",
+              "body": "Ministry of Social Affairs, Veterans and Youth Rehabilitation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Veteran allowance form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Veteran allowance receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-tourism",
+      "name": "Ministry of Tourism",
+      "description": "Ministry of Tourism is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Plane",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Tourism licence",
+          "description": "Tourism licence is filed with Ministry of Tourism. Ministry of Tourism is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Hotel classification",
+          "description": "Hotel classification is filed with Ministry of Tourism. Ministry of Tourism is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Angkor pass operator file",
+          "description": "Angkor pass operator file is filed with Ministry of Tourism. Ministry of Tourism is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Tourism licence file, so Ministry of Tourism sends the applicant back.",
+        "Hotel classification slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Angkor pass operator file was issued without the stamp Ministry of Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Tourism will not open a Tourism licence file from a phone photo alone.",
+        "Keep the stamped receipt for Hotel classification with the Khmer identity card until Ministry of Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tourism licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Tourism licence",
+              "body": "Ministry of Tourism is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Tourism licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Tourism licence receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-water-resources-and-meteorology",
+      "name": "Ministry of Water Resources and Meteorology",
+      "description": "Ministry of Water Resources and Meteorology is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Anchor",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Irrigation scheme query",
+          "description": "Irrigation scheme query is filed with Ministry of Water Resources and Meteorology. Ministry of Water Resources and Meteorology is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Flood warning note",
+          "description": "Flood warning note is filed with Ministry of Water Resources and Meteorology. Ministry of Water Resources and Meteorology is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Water permit",
+          "description": "Water permit is filed with Ministry of Water Resources and Meteorology. Ministry of Water Resources and Meteorology is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Irrigation scheme query file, so Ministry of Water Resources and Meteorology sends the applicant back.",
+        "Flood warning note slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Water permit was issued without the stamp Ministry of Water Resources and Meteorology requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Water Resources and Meteorology will not open a Irrigation scheme query file from a phone photo alone.",
+        "Keep the stamped receipt for Flood warning note with the Khmer identity card until Ministry of Water Resources and Meteorology marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Irrigation scheme query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Irrigation scheme query",
+              "body": "Ministry of Water Resources and Meteorology is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Irrigation scheme query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Irrigation scheme query receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-women-s-affairs",
+      "name": "Ministry of Women's Affairs",
+      "description": "Ministry of Women's Affairs is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Women's programme file",
+          "description": "Women's programme file is filed with Ministry of Women's Affairs. Ministry of Women's Affairs is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Protection referral",
+          "description": "Protection referral is filed with Ministry of Women's Affairs. Ministry of Women's Affairs is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Commune women-affairs note",
+          "description": "Commune women-affairs note is filed with Ministry of Women's Affairs. Ministry of Women's Affairs is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Women's programme file file, so Ministry of Women's Affairs sends the applicant back.",
+        "Protection referral slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Commune women-affairs note was issued without the stamp Ministry of Women's Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. Ministry of Women's Affairs will not open a Women's programme file file from a phone photo alone.",
+        "Keep the stamped receipt for Protection referral with the Khmer identity card until Ministry of Women's Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Women's programme file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Women's programme file",
+              "body": "Ministry of Women's Affairs is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Women's programme file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Women's programme file receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "state-secretariat-of-civil-aviation",
+      "name": "State Secretariat of Civil Aviation",
+      "description": "State Secretariat of Civil Aviation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Plane",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Aviation licence query",
+          "description": "Aviation licence query is filed with State Secretariat of Civil Aviation. State Secretariat of Civil Aviation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Airport pass",
+          "description": "Airport pass is filed with State Secretariat of Civil Aviation. State Secretariat of Civil Aviation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Flight complaint",
+          "description": "Flight complaint is filed with State Secretariat of Civil Aviation. State Secretariat of Civil Aviation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Aviation licence query file, so State Secretariat of Civil Aviation sends the applicant back.",
+        "Airport pass slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Flight complaint was issued without the stamp State Secretariat of Civil Aviation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. State Secretariat of Civil Aviation will not open a Aviation licence query file from a phone photo alone.",
+        "Keep the stamped receipt for Airport pass with the Khmer identity card until State Secretariat of Civil Aviation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Aviation licence query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Aviation licence query",
+              "body": "State Secretariat of Civil Aviation is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Aviation licence query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Aviation licence query receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "state-secretariat-of-border-affairs",
+      "name": "State Secretariat of Border Affairs",
+      "description": "State Secretariat of Border Affairs is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Border pass query",
+          "description": "Border pass query is filed with State Secretariat of Border Affairs. State Secretariat of Border Affairs is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Checkpoint complaint",
+          "description": "Checkpoint complaint is filed with State Secretariat of Border Affairs. State Secretariat of Border Affairs is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        },
+        {
+          "name": "Border community file",
+          "description": "Border community file is filed with State Secretariat of Border Affairs. State Secretariat of Border Affairs is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches."
+        }
+      ],
+      "commonIssues": [
+        "The Khmer identity card spelling does not match the Border pass query file, so State Secretariat of Border Affairs sends the applicant back.",
+        "Checkpoint complaint slots in Phnom Penh fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Border community file was issued without the stamp State Secretariat of Border Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Khmer identity card. State Secretariat of Border Affairs will not open a Border pass query file from a phone photo alone.",
+        "Keep the stamped receipt for Checkpoint complaint with the Khmer identity card until State Secretariat of Border Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Border pass query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Border pass query",
+              "body": "State Secretariat of Border Affairs is a desk in Hun Manet's cabinet in Phnom Penh. The Khmer identity card is the number the clerk matches. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Khmer identity card to the form",
+              "body": "The name and number on the Khmer identity card must match the Border pass query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Border pass query receipt before you leave Phnom Penh. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
